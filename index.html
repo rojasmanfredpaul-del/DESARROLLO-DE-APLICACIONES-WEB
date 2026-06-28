@@ -7,10 +7,12 @@
     <title>Sistema de Gestión de Ventas BALU</title>
 
 ```
-<!-- BOOTSTRAP CDN -->
+<!-- BOOTSTRAP -->
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<!-- CSS PERSONALIZADO -->
+<!-- BOOTSTRAP ICONS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
 <style>
     body {
         font-family: Arial, sans-serif;
@@ -35,7 +37,16 @@
         transition: 0.3s;
     }
 
-    /* MEDIA QUERY */
+    /* ANIMACIONES */
+    .fade-in {
+        animation: fadeIn 0.5s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
     @media (max-width: 768px) {
         header h1 {
             font-size: 22px;
@@ -52,29 +63,26 @@
 
 <body>
 
-<!-- HEADER -->
-
 <header>
-    <h1>Sistema de Gestión de Ventas BALU</h1>
+    <h1><i class="bi bi-shop"></i> Sistema de Gestión de Ventas BALU</h1>
     <p>Plataforma para administrar clientes, productos y facturación</p>
 </header>
 
-<!-- NAVBAR -->
-
 <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container">
-        <a class="navbar-brand" href="#">BALU</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-            <span class="navbar-toggler-icon"></span>
-        </button>
+        <a class="navbar-brand" href="#"><i class="bi bi-box-seam"></i> BALU</a>
 
 ```
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
     <div class="collapse navbar-collapse" id="menu">
         <ul class="navbar-nav ms-auto">
             <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
             <li class="nav-item"><a class="nav-link" href="#quienes">Quiénes Somos</a></li>
             <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+            <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
         </ul>
     </div>
 </div>
@@ -82,125 +90,117 @@
 
 </nav>
 
-<!-- MAIN -->
-
 <main class="container my-4">
 
-```
-<!-- INICIO -->
 <section id="inicio" class="text-center p-4 bg-light rounded">
     <h2>Inicio</h2>
-    <p>
-        Bienvenido al Sistema de Gestión de Ventas BALU. Administra tu negocio de forma eficiente,
-        controla productos, clientes y genera facturación fácilmente.
-    </p>
-    <a href="#contacto" class="btn btn-primary">Contáctanos</a>
+    <p>Administra tu negocio de forma eficiente.</p>
 </section>
 
-<!-- QUIENES SOMOS -->
-<section id="quienes" class="my-5">
-    <h2 class="text-center mb-4">Quiénes Somos</h2>
-    <div class="row align-items-center">
-        <div class="col-md-6">
-            <p>
-                BALU es un sistema diseñado para optimizar la gestión comercial de pequeñas y medianas empresas.
-                Permite administrar clientes, productos e inventarios de forma eficiente.
-            </p>
-            <p>
-                Nuestro objetivo es mejorar la productividad mediante herramientas tecnológicas simples y efectivas.
-            </p>
-        </div>
-        <div class="col-md-6 text-center">
-            <img src="https://via.placeholder.com/400" class="img-fluid rounded" alt="Sistema">
-        </div>
-    </div>
-</section>
-
-<!-- SERVICIOS -->
 <section id="servicios" class="my-5">
     <h2 class="text-center mb-4">Servicios</h2>
     <div class="row">
-
         <div class="col-md-4">
             <div class="card p-3 m-2">
-                <h5>Gestión de clientes</h5>
-                <p>Administra información de tus clientes de manera organizada.</p>
+                <h5><i class="bi bi-people"></i> Clientes</h5>
             </div>
         </div>
-
         <div class="col-md-4">
             <div class="card p-3 m-2">
-                <h5>Inventario</h5>
-                <p>Controla productos y existencias en tiempo real.</p>
+                <h5><i class="bi bi-box"></i> Inventario</h5>
             </div>
         </div>
-
         <div class="col-md-4">
             <div class="card p-3 m-2">
-                <h5>Facturación</h5>
-                <p>Genera facturas electrónicas fácilmente.</p>
+                <h5><i class="bi bi-receipt"></i> Facturación</h5>
             </div>
         </div>
-
     </div>
 </section>
 
-<!-- VIDEO -->
-<section class="text-center my-5">
-    <h2>Video Informativo</h2>
-    <div class="ratio ratio-16x9">
-        <iframe src="https://www.youtube.com/embed/3JluqTojuME" allowfullscreen></iframe>
-    </div>
-</section>
+<!-- SECCIÓN DINÁMICA -->
 
-<!-- CONTACTO -->
-<section id="contacto" class="my-5">
-    <h2 class="text-center mb-4">Contacto</h2>
+<section id="registro" class="my-5">
+    <h2 class="text-center mb-4">Registro de Productos</h2>
 
-    <div class="row">
-        <div class="col-md-6">
-            <form>
-                <input type="text" class="form-control mb-3" placeholder="Nombre">
-                <input type="email" class="form-control mb-3" placeholder="Correo electrónico">
-                <input type="text" class="form-control mb-3" placeholder="Asunto">
-                <textarea class="form-control mb-3" placeholder="Mensaje"></textarea>
-                <button class="btn btn-success">Enviar</button>
-            </form>
-        </div>
-
-        <div class="col-md-6">
-            <p><strong>Email:</strong> manfred@hotmail.com</p>
-            <p><strong>Teléfono:</strong> 0983672746</p>
-            <p><strong>Dirección:</strong> El Oro, Ecuador</p>
-
-            <a href="#" class="btn btn-primary m-1">Facebook</a>
-            <a href="#" class="btn btn-danger m-1">Instagram</a>
-            <a href="#" class="btn btn-success m-1">WhatsApp</a>
-        </div>
-    </div>
-</section>
 ```
+<form id="formProducto" class="mb-4">
+    <input type="text" id="nombre" class="form-control mb-2" placeholder="Nombre">
+    <input type="text" id="descripcion" class="form-control mb-2" placeholder="Descripción">
+    <input type="text" id="categoria" class="form-control mb-2" placeholder="Categoría">
+    <button class="btn btn-primary w-100">
+        <i class="bi bi-plus-circle"></i> Agregar
+    </button>
+</form>
+
+<div id="mensaje"></div>
+
+<h5>Total: <span id="total">0</span></h5>
+
+<ul id="lista" class="list-group"></ul>
+```
+
+</section>
 
 </main>
 
-<!-- ASIDE -->
-
-<aside class="container bg-light p-3 rounded my-3">
-    <h4>Información adicional</h4>
-    <p>Promoción: 20% de descuento en el primer mes.</p>
-    <p>Horario: Lunes a Viernes de 8:00 a 18:00</p>
-</aside>
-
-<!-- FOOTER -->
-
 <footer>
-    <p>Desarrollado por Manfred Paul Rojas Atiencie</p>
-    <p>Asignatura: Desarrollo de Aplicaciones Web - 2025</p>
+    <p>Desarrollado por Manfred Paul Rojas</p>
 </footer>
 
-<!-- BOOTSTRAP JS -->
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+const form = document.getElementById("formProducto");
+const lista = document.getElementById("lista");
+const mensaje = document.getElementById("mensaje");
+const total = document.getElementById("total");
+
+let contador = 0;
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const nombre = document.getElementById("nombre").value.trim();
+    const descripcion = document.getElementById("descripcion").value.trim();
+    const categoria = document.getElementById("categoria").value.trim();
+
+    if (nombre === "" || descripcion === "" || categoria === "") {
+        mensaje.innerHTML = `<div class="alert alert-danger fade-in">
+        <i class="bi bi-exclamation-triangle"></i> Campos obligatorios</div>`;
+        return;
+    }
+
+    mensaje.innerHTML = `<div class="alert alert-success fade-in">
+    <i class="bi bi-check-circle"></i> Producto agregado</div>`;
+
+    const li = document.createElement("li");
+    li.className = "list-group-item d-flex justify-content-between align-items-center fade-in";
+
+    li.innerHTML = `
+        <div>
+            <strong>${nombre}</strong> - ${descripcion}<br>
+            <span class="badge bg-primary">${categoria}</span>
+        </div>
+        <button class="btn btn-danger btn-sm eliminar">
+            <i class="bi bi-trash"></i>
+        </button>
+    `;
+
+    li.querySelector(".eliminar").addEventListener("click", function() {
+        li.remove();
+        contador--;
+        total.textContent = contador;
+    });
+
+    lista.appendChild(li);
+
+    contador++;
+    total.textContent = contador;
+
+    form.reset();
+});
+</script>
 
 </body>
 </html>
